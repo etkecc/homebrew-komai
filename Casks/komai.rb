@@ -1,6 +1,6 @@
 cask "komai" do
-  version "2026.11.24.0"
-  sha256 "f17063573d238ae02a0dfa2163816e76e161b4933e73745c376da7176afe2fb9"
+  version "2026.12.02.0"
+  sha256 "6866d893f79c4db9551739167a6926f0862c54e717a43ad90a0624b6f6b56f74"
 
   url "https://github.com/etkecc/komai/releases/download/v#{version}/komai-#{version}-macos-arm64.dmg"
   name "Komai"
